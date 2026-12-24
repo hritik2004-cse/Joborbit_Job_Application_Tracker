@@ -1,0 +1,7 @@
+import { ButtonHTMLAttributes } from "react";
+
+export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
+  children: React.ReactNode;
+  type?: string;
+  varient: "primary" | "secondary"
+};
